@@ -6,8 +6,8 @@ repository: RAG_DSL
 skills: [rag, embeddings, langchain, llm-apis, prompt-engineering, python]
 
 summary: >-
-  Ingests a legal PDF, extracts its key concepts, generates question-answer pairs about them, and
-  answers natural-language questions from a command line.
+  A RAG assistant for legal PDFs (LangChain, embeddings, vector search): it extracts key concepts,
+  generates question-answer pairs and answers natural-language questions from a command line.
 status: Complete
 
 resume:

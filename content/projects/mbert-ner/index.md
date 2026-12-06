@@ -8,8 +8,8 @@ links:
     url: https://ieeexplore.ieee.org/document/10724051
 
 summary: >-
-  Fine-tuned multilingual BERT for Hindi and English named entity recognition, ahead of
-  Indic-BERT and XLM-R baselines. Published at ICCCNT 2024.
+  Fine-tuned multilingual BERT (PyTorch, Hugging Face) for Hindi and English named entity recognition
+  (NER), ahead of Indic-BERT and XLM-R baselines at F1 0.899 and 0.946. Published at ICCCNT 2024.
 result: F1 of 0.899 on HiNER (Hindi) and 0.946 on WikiNEuRal (English).
 status: Published
 
@@ -19,7 +19,7 @@ resume:
     label: Paper link
     url: https://ieeexplore.ieee.org/document/10724051
   bullets:
-    - Fine-tuned the bert-base-multilingual-cased model for Named Entity Recognition for Hindi (HiNER) and English (WikiNEuRal).
+    - Fine-tuned the bert-base-multilingual-cased transformer for **NER** (NLP) on Hindi (HiNER) and English (WikiNEuRal).
     - Pre-processed datasets via subword tokenization and aligned entity annotations to token IDs. Conducted hyperparameter-tuning using grid search to obtain optimal performance.
     - Achieved F1 = 0.899 (HiNER) and F1 = 0.946 (WikiNEuRal), outperforming Indic-BERT and XLM-R baselines (see publication \[3\]).
   short: mBERT fine-tuned for Hindi and English NER (F1 0.899 and 0.946)

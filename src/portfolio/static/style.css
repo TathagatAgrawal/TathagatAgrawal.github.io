@@ -67,6 +67,17 @@ li { margin-bottom: 0.35rem; }
 .muted, .meta { color: var(--muted); }
 .meta { margin: 0.1rem 0 0.4rem; }
 .entry { margin-bottom: 2rem; }
+/* Each project in a list is one block: its screenshot floats to the right and the text wraps around it, running under it
+   once it is longer than the image. On a narrow screen the screenshot goes below the text. The image border keeps pale
+   screenshots visible. */
+.entry.project { display: flow-root; margin-bottom: 2.5rem; }
+.entry.project > :last-child { margin-bottom: 0; }
+.thumb { display: block; float: right; width: 48%; margin: 0.25rem 0 1rem 1.5rem; }
+@media (max-width: 36rem) { .entry.project { display: flex; flex-direction: column; } .thumb { order: 1; float: none; width: 100%; margin: 1rem 0 0; } }
+.thumb img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 4px; }
+/* Images with a light/dark pair get their display from .light-only and .dark-only, so only the others are set here. */
+.thumb img:not([class]) { display: block; }
+.thumb img:not([class]) { filter: var(--image-filter); }
 
 .table { overflow-x: auto; margin: 0 0 1.5rem; }
 figure .table { margin: 0; }

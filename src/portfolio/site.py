@@ -66,6 +66,7 @@ def _environment() -> Environment:
         month=format_date,
         daterange=_date_range,
         venue=lambda v: v.removeprefix("In: "),
+        thumb=lambda p: Markup(markdown.thumbnail_html(p.key, p.dir, p.data.thumbnail, p.page)) if p.data.thumbnail else "",
     )
     return env
 

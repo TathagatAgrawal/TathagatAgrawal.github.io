@@ -6,9 +6,11 @@ repository: computax-client-file-download
 skills: [desktop-apps, web-frontend, javascript, testing, python]
 
 summary: >-
-  A desktop tool for tax practitioners who use CompuTax: finds a client's returns and tax
-  computations across years and copies them into one folder, with nothing to install.
+  A Python desktop tool (Windows and macOS) for tax practitioners who use CompuTax: finds a client's
+  returns and tax computations across years and copies them into one folder, with fuzzy client search
+  and nothing to install.
 status: Released for Windows and macOS
+thumbnail: figures/app.webp
 
 resume:
   title: ITR Fetch

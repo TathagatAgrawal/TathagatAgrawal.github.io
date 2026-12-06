@@ -126,6 +126,7 @@ class ProjectFile(Strict):
     summary: str
     result: str | None = None
     status: str = "Complete"
+    thumbnail: str | None = None  # an image in the project folder, shown in the project lists
     resume: ProjectResume | None = None
 
     _check_date = field_validator("date", mode="before")(check_date)
@@ -694,6 +695,8 @@ def _cross_check(content: Content) -> None:
         if p.data.category not in categories:
             errors.append(f"{where}: category: {p.data.category!r} is not defined in content/config.yaml")
         check_skills(where, p.data.skills)
+        if p.data.thumbnail and not (p.dir / p.data.thumbnail).is_file():
+            errors.append(f"{where}: thumbnail: no file {p.data.thumbnail!r} in content/projects/{p.key}/")
         if p.data.repository and "/" in p.data.repository:
             errors.append(
                 f"{where}: repository: give the repository name only, e.g. {p.data.repository.split('/')[-1]!r}"

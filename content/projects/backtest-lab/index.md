@@ -7,9 +7,11 @@ private: false
 skills: [backtesting, risk-metrics, market-data, optuna, experiment-design, fastapi, databases, testing, web-frontend, excel, python]
 
 summary: >-
-  Design trading strategies visually or as JSON, backtest them on US and Indian stocks, and
-  optimise their parameters with built-in overfitting diagnostics.
+  A strategy backtesting platform: design trading strategies visually or as JSON, backtest them on US
+  and Indian stocks with NautilusTrader, and run Optuna parameter optimisation with walk-forward
+  validation and overfitting diagnostics.
 status: First working version
+thumbnail: figures/report.webp
 result: >-
   Six starter strategies, 24 indicators and parameter optimisation with walk-forward validation
   and a Deflated Sharpe Ratio check, all cross-validated against an independent backtesting

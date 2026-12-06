@@ -6,10 +6,11 @@ repository: multiple-crop-disease-prediction
 skills: [computer-vision, pytorch, visualisation, python]
 
 summary: >-
-  A convolutional network that classifies photos of crop leaves into 38 healthy and diseased
-  categories from the PlantVillage dataset.
+  A convolutional neural network (CNN, PyTorch and Keras) that classifies crop-leaf photos into 38
+  healthy and diseased categories from the PlantVillage dataset, reaching 98.28% test accuracy.
 result: 98.28% accuracy on the validation images, with precision, recall and F1 all above 98%.
 status: Complete
+thumbnail: figures/training-curves.webp
 
 resume:
   title: Multiple Disease Prediction in Crops using Deep Learning

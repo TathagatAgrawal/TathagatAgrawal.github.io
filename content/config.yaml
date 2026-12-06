@@ -41,6 +41,7 @@ website:
   projects:
     # LLMs and retrieval
     - anuchhed
+    - support-triage-refund-agent
     - clinic-agent
     - agentic-eval-framework
     - legal-rag
@@ -62,6 +63,7 @@ website:
   # The projects on the home page, in this order. Each must also be listed in `projects` above.
   featured:
     - anuchhed
+    - support-triage-refund-agent
     - agentic-eval-framework
     - trade-filter-ml
 
@@ -79,7 +81,7 @@ resumes:
     sections: [summary, skills, experience, projects, publications, education]
     skills: [languages-and-tools, generative-ai, ml-and-dl, deployment-mlops, data-and-viz]
     experience: [neural-nurture]
-    projects: [anuchhed, agentic-eval-framework, ai-clinic-scheduler]
+    projects: [anuchhed, agentic-eval-framework, support-triage-refund-agent]
     other_projects: [simple-task-management, trade-filter-ml, mbert-ner]  # one line each, under "Other projects"
     publications: [grokking-review, grokking-rigidity, mbert-ner]
     education: [vit-bhopal]
@@ -94,11 +96,11 @@ resumes:
     experience: [neural-nurture, finlatics]
     projects:
       - agentic-eval-framework
+      - support-triage-refund-agent
       - ai-clinic-scheduler
       - simple-task-management
       - mbert-ner
       - strategy-backtester
-      - stellar-classification
     publications: [grokking-review, grokking-rigidity, mbert-ner]
     education: [vit-bhopal]
 
@@ -116,7 +118,7 @@ resumes:
     experience: [neural-nurture, finlatics]
     projects:
       - strategy-backtester
-      - ai-clinic-scheduler
+      - support-triage-refund-agent
       - simple-task-management
       - mbert-ner
       - stellar-classification

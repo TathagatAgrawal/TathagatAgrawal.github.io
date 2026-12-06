@@ -6,7 +6,8 @@ repository: strategy-backtester
 skills: [backtesting, risk-metrics, market-data, pandas, testing, cli-tui, visualisation, python]
 
 summary: >-
-  An event-driven backtesting engine written from scratch, with slippage and cost modelling and
+  An event-driven backtesting engine in Python, written from scratch: slippage and transaction-cost
+  modelling, limit, stop and bracket orders, performance analytics (Sharpe, Sortino, drawdown) and
   lookahead-bias prevention enforced by tests.
 status: Complete
 

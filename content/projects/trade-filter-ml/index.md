@@ -7,12 +7,14 @@ private: false
 skills: [experiment-design, gradient-boosting, scikit-learn, calibration, optuna, mlflow, shap, pandas, market-data, risk-metrics, python]
 
 summary: >-
-  A leakage-safe meta-labeling study with a pre-registered holdout, asking whether ML can filter
-  a simple trading rule's signals well enough to matter after costs.
+  A leakage-safe machine learning study (LightGBM, meta-labeling, purged cross-validation) with a pre-
+  registered holdout, testing whether ML can filter a simple trading rule's signals well enough to
+  matter after costs.
 result: >-
   On a pre-registered holdout the filter improved all three strategies, but no gain was
   statistically distinguishable from zero.
 status: Complete
+thumbnail: figures/holdout-lift.webp
 
 resume:
   tech: Python, LightGBM, scikit-learn, Optuna, MLflow, SHAP, pandas

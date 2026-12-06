@@ -66,6 +66,32 @@ def _image_size(path: Path) -> tuple[float, float] | None:
         return None
 
 
+def thumbnail_html(key: str, directory: Path, thumbnail: str, link: bool) -> str:
+    """The <img> shown for a project in the project lists, with a dark variant if ``name.dark.ext`` exists.
+
+    The image is decorative (empty alt text): the project's title, right below it, says what it is.
+    """
+    path = directory / thumbnail
+    size = _image_size(path)
+    dims = f' width="{int(size[0])}" height="{int(size[1])}"' if size and path.suffix.lower() != ".svg" else ""
+    if size and path.suffix.lower() == ".svg":
+        dims = f' style="aspect-ratio: {size[0]:g} / {size[1]:g}"'
+    base = f"/projects/{key}/"
+    s = html.escape(base + thumbnail)
+    dark = path.with_name(f"{path.stem}.dark{path.suffix}")
+    if dark.exists():
+        d = html.escape(base + str(Path(thumbnail).with_name(dark.name)))
+        img = (
+            f'<img class="light-only" src="{s}"{dims} alt="" loading="lazy">'
+            f'<img class="dark-only" src="{d}"{dims} alt="" loading="lazy">'
+        )
+    else:
+        img = f'<img src="{s}"{dims} alt="" loading="lazy">'
+    if link:
+        return f'<a class="thumb" href="{base}" tabindex="-1" aria-hidden="true">{img}</a>'
+    return f'<span class="thumb">{img}</span>'
+
+
 def _figure_html(token: Token, env: RenderEnv, where_token: Token) -> str:
     """Build the <figure> for an image that stands alone in its paragraph."""
     src = token.attrs.get("src", "")

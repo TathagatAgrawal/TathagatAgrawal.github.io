@@ -6,8 +6,9 @@ repository: astro-ml-stellar-classification
 skills: [scikit-learn, mlflow, flask, pandas, visualisation, python]
 
 summary: >-
-  Compared MLP, SVC and Random Forest classifiers on a six-class stellar dataset, with
-  experiment tracking in MLflow and a small web app for predictions.
+  A machine learning classification project: MLP, SVC and Random Forest models (scikit-learn) compared
+  on a six-class stellar dataset, with hyperparameter tuning, MLflow experiment tracking and a Flask
+  web app for predictions.
 status: Complete
 
 resume:

@@ -7,9 +7,10 @@ private: false
 skills: [documents, fastapi, pydantic, web-frontend, testing, python]
 
 summary: >-
-  A web app for professional invoices: nine templates, correct tax handling, and a live preview
-  that is the real PDF layout, rendered by Typst as you type.
+  A FastAPI web app for professional invoices: nine templates, an exact-decimal tax engine (GST) and a
+  live preview that is the real PDF layout, rendered by Typst as you type.
 status: MVP complete
+thumbnail: figures/editor.webp
 
 resume:
   tech: Python, FastAPI, Typst, Pydantic, JavaScript

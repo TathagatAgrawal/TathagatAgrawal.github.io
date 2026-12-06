@@ -7,14 +7,15 @@ private: false
 skills: [embeddings, scikit-learn, calibration, experiment-design, llm-apis, prompt-engineering, llm-evaluation, fastapi, databases, testing, web-frontend, python]
 
 summary: >-
-  Patients describe their concern and get real appointment options with a suitable doctor. AI
-  assists with intake and routing; deterministic code owns safety and booking, and everything
-  works with the LLM switched off.
+  An AI-assisted appointment scheduler: LLM intake summaries and a calibrated embedding-based
+  classifier route patients to the right doctor, while deterministic code owns safety checks and
+  booking, and everything works with the LLM switched off.
 result: >-
   On 218 held-out cases, the trained department classifier chose an acceptable department 97.2%
   of the time with no wrong-specialist choices, against 85.3% and 8 wrong specialists for the
   hand-tuned router it replaced.
 status: Complete (version 1)
+thumbnail: figures/heldout-comparison.webp
 
 resume:
   tech: Python, FastAPI, PostgreSQL, scikit-learn, fastembed, Gemini API

@@ -6,8 +6,8 @@ repository: nse-data-fetcher
 skills: [desktop-apps, market-data, excel, testing, python]
 
 summary: >-
-  A desktop app that downloads historical price data for Indian stocks and indices into Excel,
-  one sheet per symbol, with no coding required.
+  A Python desktop app that downloads historical OHLCV price data for Indian stocks and indices (NSE)
+  into Excel, one sheet per symbol, with no coding required.
 status: Released for Windows and macOS
 
 resume:

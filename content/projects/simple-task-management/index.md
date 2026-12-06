@@ -7,15 +7,16 @@ private: false
 skills: [fastapi, databases, web-frontend, javascript, testing, python]
 
 summary: >-
-  A one-page task board built for a real CA firm and shaped by how they work: deadlines, recurring
+  A task management web app (FastAPI, SQLite, htmx) built for a real CA firm: deadlines, recurring
   compliance filings and a thread of updates on every task. It runs on one PC in their office and
   staff reach it privately over Tailscale.
 status: Deployed for the firm
+thumbnail: figures/board.webp
 
 resume:
   tech: Python, FastAPI, SQLite, htmx, Tailscale, PowerShell
   bullets:
-    - Built and deployed a **task board for a real CA firm**, designed around their needs (multiple assignees, due-date summaries, recurring GST, TDS and ITR filings, a full history thread per task); it is served from one Windows PC and reached privately over **Tailscale (tailnet)**.
+    - Built and deployed a **task management web app for a real CA firm**, designed around their needs (multiple assignees, due-date summaries, recurring GST, TDS and ITR filings, a full history thread per task); it is served from one Windows PC and reached privately over **Tailscale (tailnet)**.
     - 'Kept it deliberately simple to run without IT support: **FastAPI + SQLite + htmx** with no build step, automatic migrations, nightly online backups and PowerShell scripts that install, update and restore it, tested by CI on Windows, macOS and Linux.'
   short: task board built for a real CA firm, deployed privately over Tailscale
 ---

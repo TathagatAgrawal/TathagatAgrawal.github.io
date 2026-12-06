@@ -14,9 +14,9 @@ resume:
   title: AI Clinic Scheduler
   tech: LangGraph, LangChain, FastAPI, Pydantic, ChromaDB, Sentence-Transformers, OpenRouter, HTML/JS
   bullets:
-    - Built an LLM-powered appointment scheduling agent using a LangGraph ReAct agent to hold multi-turn conversations, interpret patient symptoms, and recommend a doctor via retrieval-augmented generation over a knowledge base of specialties and bios.
+    - Built an LLM-powered appointment scheduling agent using a LangGraph ReAct agent to hold multi-turn conversations, interpret patient symptoms, and recommend a doctor via retrieval-augmented generation over specialties and bios.
     - Implemented a RAG-based doctor-matching pipeline with Sentence-Transformers embeddings persisted in a Chroma vector store, exposed to the agent as a callable retriever tool.
-    - Designed explicit Pydantic schemas for every tool call so malformed arguments from less-reliable models surface as correctable errors instead of crashing the agent.
+    - Designed explicit Pydantic schemas for every **tool call** so malformed arguments from less-reliable models surface as correctable errors instead of crashing the agent.
     - Built a FastAPI backend serving patient chat, doctor/slot lookups, and admin endpoints, alongside a no-build-step HTML/JS frontend for patient booking and a receptionist admin view.
   variants:
     general:

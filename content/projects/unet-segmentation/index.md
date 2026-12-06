@@ -6,16 +6,17 @@ repository: UNET_semantic_segmentation
 skills: [computer-vision, pytorch, visualisation, python]
 
 summary: >-
-  A U-Net written in PyTorch that separates pets from the background in Oxford-IIIT Pet images,
-  pixel by pixel.
+  A U-Net in PyTorch for semantic image segmentation (computer vision): it separates pets from the
+  background in Oxford-IIIT Pet images pixel by pixel, at 91.89% accuracy.
 result: Pixel accuracy on the training images rose from 75.9% to 91.9% over 10 epochs.
 status: Complete
+thumbnail: figures/predictions.webp
 
 resume:
   title: Semantic Segmentation using U-Net
   tech: PyTorch, U-Net, CNN, Segmentation
   bullets:
-    - Implemented the U-Net architecture for binary semantic segmentation on the Oxford-IIIT Pet dataset.
+    - Implemented the U-Net architecture for binary semantic segmentation (computer vision) on the Oxford-IIIT Pet dataset.
     - Designed and optimized data pre-processing pipelines (augmentation, normalization, resizing) and trained the network with binary cross-entropy loss and Adam optimizer.
     - Achieved high segmentation accuracy of 91.89%.
   variants:
